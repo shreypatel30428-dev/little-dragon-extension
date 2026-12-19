@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Little Dragon Extension",
+  "version": "1.7",
+  "description": "Mac-style new tab dashboard",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": [
+    "geolocation"
+  ],
+  "host_permissions": [
+    "https://api.open-meteo.com/*"
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; style-src 'self'; img-src 'self' data: blob: https://www.google.com https://*.gstatic.com; connect-src https://api.open-meteo.com; base-uri 'none'; form-action 'none'"
+  }
+}
